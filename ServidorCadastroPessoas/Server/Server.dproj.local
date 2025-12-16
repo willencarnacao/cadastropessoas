@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/12/15 23:37:36.000.802,=C:\Users\wille\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/12/15 23:38:21.000.614,C:\Users\wille\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\wille\Documents\Projetos\Delphi\cadastropessoas\ServidorCadastroPessoas\Server.dproj</Transaction>
+    <Transaction>2025/12/15 23:54:32.262,=C:\Users\wille\Documents\Projetos\Delphi\cadastropessoas\ServidorCadastroPessoas\Controllers\PessoaController.pas</Transaction>
+    <Transaction>2025/12/15 23:54:41.310,=C:\Users\wille\Documents\Projetos\Delphi\cadastropessoas\ServidorCadastroPessoas\Domain\Endereco.pas</Transaction>
+    <Transaction>2025/12/15 23:54:41.310,=C:\Users\wille\Documents\Projetos\Delphi\cadastropessoas\ServidorCadastroPessoas\Domain\Pessoa.pas</Transaction>
+    <Transaction>2025/12/15 23:54:48.111,=C:\Users\wille\Documents\Projetos\Delphi\cadastropessoas\ServidorCadastroPessoas\DTO\PessoaDTO.pas</Transaction>
+    <Transaction>2025/12/15 23:54:48.111,=C:\Users\wille\Documents\Projetos\Delphi\cadastropessoas\ServidorCadastroPessoas\DTO\EnderecoDTO.pas</Transaction>
+    <Transaction>2025/12/15 23:54:54.332,=C:\Users\wille\Documents\Projetos\Delphi\cadastropessoas\ServidorCadastroPessoas\Services\PessoaService.pas</Transaction>
+    <Transaction>2025/12/15 23:55:01.450,=C:\Users\wille\Documents\Projetos\Delphi\cadastropessoas\ServidorCadastroPessoas\Infra\FDConnectionFactory.pas</Transaction>
+    <Transaction>2025/12/16 14:50:50.325,=C:\Users\wille\Documents\Projetos\Delphi\cadastropessoas\ServidorCadastroPessoas\Repositories\PessoaRepository.pas</Transaction>
+    <Transaction>2025/12/16 14:54:15.703,=C:\Users\wille\Documents\Projetos\Delphi\cadastropessoas\ServidorCadastroPessoas\DTO\PessoaListaDTO.pas</Transaction>
+  </Transactions>
+</BorlandProject>
