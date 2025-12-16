@@ -1,0 +1,11 @@
+/DAO/__history
+/Data/__history
+/Rgn/__history
+/Service/__history
+/UI/__history
+/VO/__history
+/VO/*.dcu
+/Win32/Debug/*.dcu
+/Win32/Debug
+*.dcu
+__history
